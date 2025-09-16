@@ -2,7 +2,10 @@
 Algunos ficheros útiles para la implementación de drush en tu entorno local de desarrollo.
 
 ## Para entornos que utilizan DDev
-Copia el archivo .bash_aliases en tu proyecto, en el directorio de configuración de .ddev, en la ruta ./.ddev/homeadditions/.bash_aliases.
+Copia el archivo bash_aliases en tu proyecto, en el directorio de configuración de .ddev, en la ruta 
+```
+./.ddev/homeadditions/.bash_aliases
+```
 Esto te permitirá usar el autocomplete de drush desde dentro del contenedor de PHP (ddev ssh).
 
 ## Para entornos que utilizan docker-compose
